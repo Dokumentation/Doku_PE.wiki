@@ -1,1 +1,1 @@
-Welcome to the Doku_PE wiki!
+![exmaralda](http://exmaralda.org/media/Unbenannt-1-320x64.png)
